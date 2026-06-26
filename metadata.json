@@ -1,0 +1,6 @@
+{
+  "name": "Explorer",
+  "description": "An offline-first travel companion with interactive offline maps, safety check-in, real-time SOS alerts, and an AI Travel Guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
